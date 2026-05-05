@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineWave - Minhas Listas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">CINEWAVE</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="populares.html">Populares</a></li>
+            <li><a href="listas.html" class="active">Listas</a></li>
+            <li><a href="esportes.html">Esportes</a></li>
+        </ul>
+        <div class="search-container">
+            <input type="text" placeholder="Buscar na lista...">
+            <a href="login.html" class="btn-login">Entrar</a>
+        </div>
+    </header>
+
+    <main>
+        <div style="padding: 40px 5% 0;">
+            <h2 style="font-size: 2rem; margin-bottom: 10px;">Minha Lista</h2>
+            <p style="color: var(--text-muted);">Filmes que você salvou para assistir mais tarde.</p>
+        </div>
+
+        <section class="movie-grid">
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/uS9O0S0R4v5U6r7Y6W8O.jpg" alt="Oppenheimer">
+                <div class="overlay">
+                    <h3>Oppenheimer</h3>
+                    <p>Drama / História</p>
+                    <a href="#" class="btn-login" style="margin-top:10px;">Assistir Agora</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/v9O0S0R4v5U6r7Y6W8O.jpg" alt="The Batman">
+                <div class="overlay">
+                    <h3>The Batman</h3>
+                    <p>Ação / Noir</p>
+                    <a href="#" class="btn-login" style="margin-top:10px;">Assistir Agora</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/dB6S9O0S0R4v5U6r7Y6W8O.jpg" alt="Furiosa">
+                <div class="overlay">
+                    <h3>Furiosa</h3>
+                    <p>Ação / Aventura</p>
+                    <a href="#" class="btn-login" style="margin-top:10px;">Assistir Agora</a>
+                </div>
+            </div>
+        </section>
+
+        <div style="padding: 20px 5% 0;">
+            <h2 style="font-size: 1.5rem; margin-bottom: 10px;">Continuar Assistindo</h2>
+        </div>
+
+        <section class="movie-grid">
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/7WsyChvYDf3oSI0Mp91o9Zllcmj.jpg" alt="A Criada">
+                <div class="overlay">
+                    <h3>A Criada</h3>
+                    <p>Parei em: 45min</p>
+                    <a href="#" class="btn-login" style="margin-top:10px;">Retomar</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 50px 5%; text-align: center; color: var(--text-muted); font-size: 0.8rem; border-top: 1px solid #222; margin-top: 40px;">
+        <p>&copy; 2026 CineWave - Trabalho de Curso</p>
+    </footer>
+</body>
+</html>
